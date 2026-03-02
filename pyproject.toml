@@ -34,7 +34,7 @@ dependencies = [
     "tskit",
     "tszip",
     "numcodecs>=0.6,<0.15.1",
-    "zarr<3",
+    "zarr>=3.1",
 ]
 dynamic = ["version"]
 keywords = ["tree sequence", "ancestral recombination graph", "tskit", "quality control"]
